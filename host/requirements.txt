@@ -1,3 +1,4 @@
 psutil>=5.9.0
 pyserial>=3.5
 mpremote>=1.29.0
+zipp>=3.19.1 # not directly required, pinned by Snyk to avoid a vulnerability
